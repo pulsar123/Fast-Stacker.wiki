@@ -1,0 +1,1 @@
+http://pulsar124.wikia.com/wiki/Fast_Stacker
